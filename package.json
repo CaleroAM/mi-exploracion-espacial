@@ -1,0 +1,17 @@
+{
+  "name": "mi-exploracion-espacial",
+  "version": "1.0.0",
+  "description": "Taller Node.js para Novatos Aventureros: registro de planetas favoritos",
+  "main": "index.js",
+  "scripts": {
+    "explorar": "node index.js",
+    "habitables": "node index.js habitables"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cowsay": "^1.6.0"
+  }
+}
